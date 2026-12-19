@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bocal Sem Fio — iluminação por ressonância | Julio Cesar Campos Machado</title>
+<meta name="description" content="Um transmissor por cômodo alimenta lâmpadas LED, celular e controles sem nenhum fio: bocal receptor E27, pilha-antena e capa receptora por ressonância magnética de 6,78 MHz.">
+<meta property="og:title" content="Bocal Sem Fio — a lâmpada entra na casa e já funciona">
+<meta property="og:description" content="Iluminação sem fiação por ressonância magnética: transmissor por cômodo, bocal receptor E27, pilha-antena e celular carregando no campo. Projeto de Julio Cesar Campos Machado.">
+<meta property="og:image" content="https://juliocamposmachado.github.io/bocal-sem-fio/imagens/render-comodo.jpg">
+<meta property="og:type" content="website">
+<style>
+  :root{--bg:#0b1220;--card:#111a2e;--line:#22304d;--tx:#e2e8f0;--mut:#94a3b8;--gold:#facc15;--blue:#38bdf8;--green:#22c55e}
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.55}
+  header{padding:48px 20px 8px;text-align:center}
+  h1{font-size:clamp(28px,5vw,44px);margin:0 0 6px} h1 span{color:var(--gold)}
+  .sub{color:var(--mut);max-width:760px;margin:0 auto}
+  main{max-width:920px;margin:0 auto;padding:20px}
+  section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin:18px 0}
+  h2{margin-top:0;font-size:22px} h2 b{color:var(--gold)}
+  img{max-width:100%;border-radius:10px;display:block;margin:12px auto}
+  table{width:100%;border-collapse:collapse;margin:10px 0} th,td{border-bottom:1px solid var(--line);padding:8px;text-align:left} th{color:var(--gold)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+  .mini{background:#0d1626;border:1px solid var(--line);border-radius:10px;padding:14px}
+  .mini h3{margin:0 0 6px;color:var(--blue)}
+  .price{font-size:26px;color:var(--gold);font-weight:700}
+  .pitch{border-color:var(--gold)}
+  a{color:var(--blue)}
+  footer{text-align:center;color:var(--mut);padding:26px 16px 40px;font-size:14px}
+  .quote{font-style:italic;color:#fde68a;border-left:4px solid var(--gold);padding-left:14px}
+</style>
+</head>
+<body>
+<header>
+  <h1>BOCAL <span>SEM FIO</span></h1>
+  <p class="sub">A lâmpada entra na casa e já funciona. Um transmissor por cômodo alimenta lâmpadas LED, celular e controles — sem nenhum fio chegando neles.</p>
+</header>
+<main>
+  <img src="imagens/render-comodo.jpg" alt="Sala com transmissor de teto alimentando lâmpada, abajur e celular sem fios">
+
+  <section>
+    <h2>A ideia, nas palavras do <b>inventor</b></h2>
+    <p class="quote">"Um transmissor dentro da casa e as lâmpadas não teriam mais fiação — era só um terminal transmitindo e colocava a lâmpada, a lâmpada entrava na casa já funcionava, porque é tudo hoje de LED. Ou um bocal de recepção do sinal."</p>
+    <p>— Julio Cesar Campos Machado, 19/12/2026. O ponto-chave está certo: como hoje é tudo LED (5–15 W por lâmpada), pouca energia precisa viajar pelo ar — e a <b>ressonância magnética</b> entrega watts a metros de distância.</p>
+  </section>
+
+  <section>
+    <h2>Como <b>funciona</b></h2>
+    <p>Na banda de <b>6,78 MHz</b> — a faixa internacional reservada para transferência de energia sem fio — uma bobina transmissora no cômodo cria um campo magnético oscilante. Cada receptor tem sua bobina sintonizada na mesma frequência e colhe a energia. É o princípio do carregador sem fio do celular, ampliado para a escala do cômodo. Energia por rádio comum (Wi-Fi) entregaria só microwatts; a ressonância em campo próximo entrega <b>watts</b>, com eficiência de 30–65% na zona útil.</p>
+    <img src="imagens/desenho-comodo.png" alt="Desenho técnico do cômodo com zona útil do transmissor">
+    <div class="grid">
+      <div class="mini"><h3>Transmissor do cômodo</h3><p>Placa fina no teto (Ø 1,8 m), amplificador GaN de 150 W, bobina de fio Litz. Enxerga cada receptor e divide a energia: lâmpada tem prioridade, celular pega o excedente.</p></div>
+      <div class="mini"><h3>Bocal receptor E27</h3><p>Rosca comum por fora — qualquer lâmpada LED rosqueia. Por dentro: bobina receptora, retificador, driver e supercapacitor anti-piscada.</p></div>
+      <div class="mini"><h3>Pilha-antena</h3><p>Uma "pilha" AA que é um receptor: bobina no corpo, regulador de 1,5 V. Controle remoto e sensores nunca mais trocam pilha.</p></div>
+      <div class="mini"><h3>Capa receptora</h3><p>A bobina entra na capa do celular — a mesma família da <a href="https://juliocamposmachado.github.io/capa-piezo-redmi-note14/">Capa Piezo</a>: colhe som, vibração e sol, e bebe do campo do cômodo.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>O bocal <b>receptor</b></h2>
+    <img src="imagens/desenho-bocal.png" alt="Corte técnico do bocal receptor E27">
+    <img src="imagens/desenho-pilha-antena.png" alt="Desenho da pilha-antena AA">
+  </section>
+
+  <section>
+    <h2>Números <b>honestos</b></h2>
+    <table>
+      <tr><th>Carga do cômodo</th><th>Potência útil</th></tr>
+      <tr><td>4 lâmpadas LED de 9 W</td><td>36 W</td></tr>
+      <tr><td>Celular carregando</td><td>12 W</td></tr>
+      <tr><td>Controles, sensores, standby</td><td>1,1 W</td></tr>
+      <tr><td><b>Total útil</b></td><td><b>≈ 49 W</b></td></tr>
+    </table>
+    <p>Com eficiência média de 35–45%, o transmissor consome <b>≈ 109–140 W</b>. Este sistema <b>não economiza energia — ele elimina fios</b>: luz em qualquer ponto, sem obra, sem eletroduto, sem eletricista. Campo calculado a 1 m: ≈ 3,8 µT, abaixo da referência internacional de exposição para público geral nessa faixa (~27 µT). Objetos metálicos estranhos derrubam a potência automaticamente (proteção FOD, a mesma dos carregadores atuais).</p>
+    <p><b>Limites declarados:</b> um transmissor por cômodo (não um por casa); zona útil é um cone de raio ≈ 2 m sob o painel; celular a 3 m+ carrega devagar; metais grandes desviam energia e acionam a proteção.</p>
+  </section>
+
+  <section>
+    <h2>Preço de <b>pré-lançamento</b></h2>
+    <table>
+      <tr><th>Item</th><th>Pré-lançamento</th><th>Lançamento</th></tr>
+      <tr><td>Transmissor de cômodo</td><td>US$ 149 · R$ 749</td><td>US$ 199 · R$ 999</td></tr>
+      <tr><td>Bocal receptor E27</td><td>US$ 19 · R$ 99</td><td>US$ 25 · R$ 129</td></tr>
+      <tr><td>Pilha-antena AA</td><td>US$ 9 · R$ 49</td><td>US$ 12 · R$ 59</td></tr>
+      <tr><td><b>Kit cômodo</b> (1 TX + 4 bocais + 2 pilhas-antena)</td><td><b>US$ 239 · R$ 1.199</b></td><td>US$ 299 · R$ 1.499</td></tr>
+    </table>
+    <p>Custo industrial estimado do kit: ≈ US$ 95 em escala. Protótipo de bancada completo: ≈ R$ 450–650 em peças de varejo (lista completa no repositório).</p>
+  </section>
+
+  <section>
+    <h2>Royalties de <b>mercado</b></h2>
+    <p>Licenciamento nos padrões do setor de eletrônicos de consumo: <b>4% das vendas líquidas</b> (licença não exclusiva) ou <b>6% com exclusividade de lançamento mundial por 12 meses</b>, com adiantamento reembolsável a negociar. No kit de US$ 239, são US$ 9,56–14,34 por unidade ao inventor — a fabricante fica com a margem industrial inteira.</p>
+  </section>
+
+  <section class="pitch">
+    <h2>Para <b>fabricantes</b></h2>
+    <p>Iluminação, smart home e acessórios: quem assina primeiro leva a exclusividade de lançamento. O projeto está documentado por completo — engenharia, desenhos, peças e orçamento — no repositório público.</p>
+    <p><b>Contato:</b> Julio Cesar Campos Machado · Like Look Solutions · <a href="mailto:juliocamposmachado@gmail.com">juliocamposmachado@gmail.com</a> · WhatsApp da Rádio Tatuapé FM: +55 11 97060-3441</p>
+  </section>
+
+  <section>
+    <h2>Registro e <b>autoria</b></h2>
+    <p>Projeto concebido e publicado por <b>Julio Cesar Campos Machado</b> em <b>19 de dezembro de 2026</b>, com engenharia completa e desenhos neste repositório público como registro de anterioridade. Proteção pretendida: modelo de utilidade no INPI — o prazo de graça (art. 12 da LPI) corre até <b>18/12/2027</b>.</p>
+  </section>
+</main>
+<footer>
+  Site criado por Julio Cesar Campos Machado · Like Look Solutions (desde 1994)<br>
+  Projeto irmão: <a href="https://juliocamposmachado.github.io/capa-piezo-redmi-note14/">Capa Piezo Geradora</a>
+</footer>
+</body>
+</html>
