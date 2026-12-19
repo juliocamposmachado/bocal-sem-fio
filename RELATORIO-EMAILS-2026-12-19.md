@@ -67,3 +67,11 @@ Números apresentados: kit cômodo custo ≈ US$ 95, atacado US$ 190, varejo US$
 - Respostas das fabricantes: acompanhar nas caixas radiotatuapefm@gmail.com (remetente) e juliocamposmachado@gmail.com (contato informado nas propostas).
 - Quem assina primeiro leva a exclusividade de lançamento mundial por 12 meses (condição informada a todas).
 - INPI (modelo de utilidade): depósito R$ 130 + exame R$ 280; prazo de graça até **18/12/2027** para os dois projetos — decisão de depósito pendente do autor.
+
+## ADENDO — madrugada de 19/12/2026 (após o relatório inicial)
+- **Capa 3** criada (receptora do transmissor do cômodo) e publicada nos dois sites.
+- **Transmissor final Rev. A:** desenho técnico + foto comercial publicados (hashes SHA-256 na página).
+- **Vídeo comercial "Tesla sonhou o planeta. Nós começamos pelo cômodo."** produzido e publicado (site, 4 Páginas FB, perfil, Threads, IG Muse Lab).
+- **Tomada Sem Fio (TV):** engenharia + conta de carga publicadas; modo TV entrega 75–85 W a 1 m (TVs até 50"); Pro 300 W para 55"+.
+- **Publicações Bocal completas:** LinkedIn https://www.linkedin.com/feed/update/urn:li:activity:7539903855891902464/ · X https://x.com/DevJulioMachado/status/2134138655984005483
+- **Multiplicador hexagonal avaliado:** multiplica tensão, não potência; não aumenta a energia disponível; nota honesta publicada na página.
