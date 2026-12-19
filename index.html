@@ -121,6 +121,21 @@
       <tr><td>Capa 3 (celular)</td><td>≈ 11 mm de espessura</td><td>uma capa de celular reforçada</td></tr>
     </table>
 
+    <h2>Tomada Sem Fio — <b>energia para a televisão</b> (19/12/2026)</h2>
+    <img src="imagens/desenho-tomada.png" alt="Desenho da Tomada Sem Fio alimentando a televisão">
+    <p>A televisão é o aparelho que mais pede fio na sala. A Tomada Sem Fio é uma placa de parede padrão 4×2 (120 × 80 mm) que cola atrás da TV e entrega <b>127 V em corrente alternada senoidal, até 150 W</b>, numa tomada padrão brasileiro — sem nenhum fio atrás. Por dentro: bobina receptora Ø 90 mm (15 espiras), retificação síncrona e inversor senoidal de 60 Hz.</p>
+    <h3>A conta honesta da carga — é suficiente?</h3>
+    <table>
+      <tr><th>Distância da TV ao painel</th><th>Entrega à TV (modo TV)</th><th>Serve para</th></tr>
+      <tr><td>1,0 m</td><td><b>≈ 75–85 W</b></td><td>TVs até 50"</td></tr>
+      <tr><td>1,5 m</td><td><b>≈ 60–70 W</b></td><td>TVs até 43"</td></tr>
+      <tr><td>2,0 m</td><td><b>≈ 45–55 W</b></td><td>TVs 32–43"</td></tr>
+      <tr><td>2,5 m+</td><td>&lt; 40 W</td><td>eletrônicos leves</td></tr>
+    </table>
+    <p>No <b>modo TV</b>, o transmissor prioriza a tomada e as lâmpadas mantêm o básico. TVs de 55"+ pedem o transmissor <b>Pro de 300 W</b> (≈ 130–150 W à tomada a 1,5 m). <b>Preço: US$ 49 / R$ 249</b> (pré-lançamento); Kit Sala de TV (transmissor + tomada + 2 bocais): <b>US$ 249 / R$ 1.249</b>. Detalhe: <a href="https://github.com/juliocamposmachado/bocal-sem-fio/blob/main/TOMADA.md">TOMADA.md</a>.</p>
+    <h3>E um multiplicador de tensão, aumenta a energia?</h3>
+    <p>Não. Um multiplicador (Cockcroft-Walton/Dickson) multiplica <b>tensão</b>, não energia: a potência de saída é sempre menor que a de entrada — sobe a tensão, cai a corrente na mesma proporção. Para entregar watts a lâmpadas e TV, o que importa é potência, e é isso que o nosso estágio de retificação síncrona + conversão entrega com menos perda. Avaliamos multiplicadores para receptores muito distantes (tensão induzida baixa) e o conversor elevador moderno faz esse trabalho melhor. Números honestos, sem milagre: é assim que o projeto se apresenta.</p>
+
     <h2>O transmissor <b>final</b> — desenho e foto comercial (19/12/2026)</h2>
     <img src="imagens/transmissor-comercial.jpg" alt="Foto comercial do transmissor de cômodo instalado no teto de uma sala">
     <p>Foto comercial do produto: painel circular de teto Ø 1.800 mm com anel de luz de status (verde = campo ativo), alimentando a lâmpada pendente, o abajur, o celular sobre a mesa (Capa 3) e o controle remoto (pilha-antena) — nenhum fio chegando a nenhum deles.</p>
