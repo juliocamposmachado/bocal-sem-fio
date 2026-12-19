@@ -71,6 +71,14 @@
   </section>
 
   <section>
+    <h2>Receptor <b>v2</b> — anel hexagonal + partida a frio (19/12/2026)</h2>
+    <img src="imagens/desenho-anel-hexagonal.png" alt="Anel hexagonal de bobinas do receptor v2">
+    <p>A segunda geração do receptor aplica a <b>teoria do Multiplicador Hexagonal</b> do inventor: <b>seis bobinas pequenas em anel ao redor da rosca E27</b>, cada uma com seu diodo para o nó comum. Bobinas em ângulos diferentes acoplam conforme a posição do bocal — pendurado, deitado ou inclinado, sem ponto morto — e o diodo por bobina impede que uma bobina mal acoplada descarregue as outras.</p>
+    <p>Na eletrônica, um <b>multiplicador Dickson/Cockcroft–Walton de 2–3 estágios</b> faz a <b>partida a frio</b>: a 2 m do painel, a tensão induzida é ~1,0 V e uma ponte comum entrega 0,8 V, que não acorda driver nenhum; o multiplicador eleva para <b>~5,7 V</b> (simulado ciclo a ciclo), acorda o sistema, e a retificação síncrona assume os watts. O multiplicador para de render no estágio 3 sob carga de lâmpada — por isso são 2–3 estágios, e todo o receptor trabalha abaixo de 24 V.</p>
+    <p>A teoria completa, com simulação e limites honestos, está no site irmão: <a href="https://juliocamposmachado.github.io/hexagonal-multiplicador/">Multiplicador Hexagonal</a>.</p>
+  </section>
+
+  <section>
     <h2>Números <b>honestos</b></h2>
     <table>
       <tr><th>Carga do cômodo</th><th>Potência útil</th></tr>
@@ -134,7 +142,7 @@
     </table>
     <p>No <b>modo TV</b>, o transmissor prioriza a tomada e as lâmpadas mantêm o básico. TVs de 55"+ pedem o transmissor <b>Pro de 300 W</b> (≈ 130–150 W à tomada a 1,5 m). <b>Preço: US$ 49 / R$ 249</b> (pré-lançamento); Kit Sala de TV (transmissor + tomada + 2 bocais): <b>US$ 249 / R$ 1.249</b>. Detalhe: <a href="https://github.com/juliocamposmachado/bocal-sem-fio/blob/main/TOMADA.md">TOMADA.md</a>.</p>
     <h3>E um multiplicador de tensão, aumenta a energia?</h3>
-    <p>Não. Um multiplicador (Cockcroft-Walton/Dickson) multiplica <b>tensão</b>, não energia: a potência de saída é sempre menor que a de entrada — sobe a tensão, cai a corrente na mesma proporção. Para entregar watts a lâmpadas e TV, o que importa é potência, e é isso que o nosso estágio de retificação síncrona + conversão entrega com menos perda. Avaliamos multiplicadores para receptores muito distantes (tensão induzida baixa) e o conversor elevador moderno faz esse trabalho melhor. Números honestos, sem milagre: é assim que o projeto se apresenta.</p>
+    <p>Não. Um multiplicador (Cockcroft-Walton/Dickson) multiplica <b>tensão</b>, não energia: a potência de saída é sempre menor que a de entrada — sobe a tensão, cai a corrente na mesma proporção. Para entregar watts a lâmpadas e TV, o que importa é potência, e é isso que o nosso estágio de retificação síncrona + conversão entrega com menos perda. Onde o multiplicador <b>é</b> a ferramenta certa é na <b>partida a frio</b> do receptor v2: longe do painel, a tensão induzida é baixa demais para acordar a eletrônica, e o Dickson de 2–3 estágios levanta essa tensão até o sistema partir — depois quem entrega os watts é a retificação síncrona. Tensão dá para multiplicar; energia, não. Números honestos, sem milagre: é assim que o projeto se apresenta. Detalhes em <a href="https://juliocamposmachado.github.io/hexagonal-multiplicador/">Multiplicador Hexagonal</a>.</p>
 
     <h2>O transmissor <b>final</b> — desenho e foto comercial (19/12/2026)</h2>
     <img src="imagens/transmissor-comercial.jpg" alt="Foto comercial do transmissor de cômodo instalado no teto de uma sala">
